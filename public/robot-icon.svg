@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" fill="none">
+  <!-- Background -->
+  <rect width="1200" height="1200" fill="#1a1a1a" rx="24"/>
+  
+  <!-- Robot Body -->
+  <rect x="300" y="400" width="600" height="500" rx="40" fill="#2a2a2a" stroke="#00d4ff" stroke-width="8"/>
+  
+  <!-- Robot Head -->
+  <rect x="350" y="200" width="500" height="300" rx="50" fill="#2a2a2a" stroke="#00d4ff" stroke-width="8"/>
+  
+  <!-- Eyes -->
+  <circle cx="450" cy="320" r="40" fill="#00d4ff"/>
+  <circle cx="750" cy="320" r="40" fill="#00d4ff"/>
+  <circle cx="450" cy="320" r="20" fill="#ffffff"/>
+  <circle cx="750" cy="320" r="20" fill="#ffffff"/>
+  
+  <!-- Antenna -->
+  <line x1="600" y1="200" x2="600" y2="100" stroke="#00d4ff" stroke-width="6"/>
+  <circle cx="600" cy="90" r="15" fill="#00d4ff"/>
+  
+  <!-- Mouth -->
+  <rect x="500" y="420" width="200" height="20" rx="10" fill="#00d4ff"/>
+  
+  <!-- Chest Panel -->
+  <rect x="400" y="500" width="400" height="200" rx="20" fill="#1a1a1a" stroke="#00d4ff" stroke-width="4"/>
+  
+  <!-- Chest Details -->
+  <circle cx="500" cy="580" r="15" fill="#00d4ff"/>
+  <circle cx="600" cy="580" r="15" fill="#00d4ff"/>
+  <circle cx="700" cy="580" r="15" fill="#00d4ff"/>
+  
+  <!-- Arms -->
+  <rect x="200" y="450" width="80" height="200" rx="40" fill="#2a2a2a" stroke="#00d4ff" stroke-width="6"/>
+  <rect x="920" y="450" width="80" height="200" rx="40" fill="#2a2a2a" stroke="#00d4ff" stroke-width="6"/>
+  
+  <!-- Hands -->
+  <circle cx="240" cy="680" r="30" fill="#2a2a2a" stroke="#00d4ff" stroke-width="6"/>
+  <circle cx="960" cy="680" r="30" fill="#2a2a2a" stroke="#00d4ff" stroke-width="6"/>
+  
+  <!-- Legs -->
+  <rect x="400" y="900" width="120" height="200" rx="20" fill="#2a2a2a" stroke="#00d4ff" stroke-width="6"/>
+  <rect x="680" y="900" width="120" height="200" rx="20" fill="#2a2a2a" stroke="#00d4ff" stroke-width="6"/>
+  
+  <!-- Feet -->
+  <rect x="380" y="1080" width="160" height="40" rx="20" fill="#2a2a2a" stroke="#00d4ff" stroke-width="6"/>
+  <rect x="660" y="1080" width="160" height="40" rx="20" fill="#2a2a2a" stroke="#00d4ff" stroke-width="6"/>
+  
+  <!-- Debugging Elements -->
+  <circle cx="100" cy="100" r="8" fill="#00ff88"/>
+  <circle cx="1100" cy="100" r="8" fill="#00ff88"/>
+  <circle cx="100" cy="1100" r="8" fill="#00ff88"/>
+  <circle cx="1100" cy="1100" r="8" fill="#00ff88"/>
+  
+  <!-- Code Lines -->
+  <line x1="50" y1="150" x2="200" y2="150" stroke="#00ff88" stroke-width="3" opacity="0.6"/>
+  <line x1="50" y1="170" x2="180" y2="170" stroke="#00ff88" stroke-width="3" opacity="0.6"/>
+  <line x1="50" y1="190" x2="220" y2="190" stroke="#00ff88" stroke-width="3" opacity="0.6"/>
+  
+  <line x1="1000" y1="150" x2="1150" y2="150" stroke="#00ff88" stroke-width="3" opacity="0.6"/>
+  <line x1="1020" y1="170" x2="1150" y2="170" stroke="#00ff88" stroke-width="3" opacity="0.6"/>
+  <line x1="980" y1="190" x2="1150" y2="190" stroke="#00ff88" stroke-width="3" opacity="0.6"/>
+  
+  <line x1="50" y1="1050" x2="200" y2="1050" stroke="#00ff88" stroke-width="3" opacity="0.6"/>
+  <line x1="50" y1="1070" x2="180" y2="1070" stroke="#00ff88" stroke-width="3" opacity="0.6"/>
+  <line x1="50" y1="1090" x2="220" y2="1090" stroke="#00ff88" stroke-width="3" opacity="0.6"/>
+  
+  <line x1="1000" y1="1050" x2="1150" y2="1050" stroke="#00ff88" stroke-width="3" opacity="0.6"/>
+  <line x1="1020" y1="1070" x2="1150" y2="1070" stroke="#00ff88" stroke-width="3" opacity="0.6"/>
+  <line x1="980" y1="1090" x2="1150" y2="1090" stroke="#00ff88" stroke-width="3" opacity="0.6"/>
+</svg>
